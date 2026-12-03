@@ -2,7 +2,7 @@
 
 Painel interativo feito com **React + Vite** que consome uma **API pública** de produtos e mostra uma vitrine para a loja **Imagine Tudo**, a empresa criada por três irmãs no Desafio 01.
 
-🔗 **Aplicação publicada:** LINK_VERCEL
+🔗 **Aplicação publicada:** https://imagine-tudo-painel.vercel.app
 📁 **Repositório:** https://github.com/kaculacamila-ctrl/imagine-tudo-painel
 🌐 **Página institucional (Desafio 01):** https://kaculacamila-ctrl.github.io/imagine-tudo/
 
